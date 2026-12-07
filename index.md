@@ -22,7 +22,7 @@ If your phone backs up apps to your Google account, that backup may include your
 
 ## How Farmer Trucker Replies
 
-In the current version of the app, Farmer Trucker's replies are written inside the app, and your messages are not sent to any AI service. If that changes, we will update this policy before the change reaches your phone, and it will say what is sent and to whom.
+In the current version of the app, Farmer Trucker answers every message with the same short reply built into the app, and your messages are not sent to any AI service. If that changes, we will update this policy before the change reaches your phone, and it will say what is sent and to whom.
 
 ## Reading Replies Aloud
 
